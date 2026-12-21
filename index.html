@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synapta · Webs y agentes de IA para negocios con cita</title>
+<meta name="claude:search" content="Web de la agencia Synapta: webs profesionales, agentes de inteligencia artificial que atienden por chat, WhatsApp y teléfono, y panel de gestión para negocios con cita o reserva. Página oscura azul noche con acentos verdes, conversación animada en un móvil, servicios con botón para consultar precio y formulario por pasos. Se puede ver en español o en inglés.">
+<meta name="title-en" content="Synapta · Websites and AI agents for appointment-based businesses">
+<meta name="description" content="Synapta crea webs profesionales y agentes de inteligencia artificial que atienden a tus clientes y dan citas 24/7 por la web, WhatsApp y teléfono, con un panel para gestionarlo todo.">
+<meta name="theme-color" content="#14122B">
+<meta property="og:title" content="Synapta · Tu negocio atendiendo y dando citas 24/7">
+<meta property="og:description" content="Webs profesionales y agentes de IA para restaurantes, peluquerías, clínicas estéticas, talleres y negocios con cita.">
+<meta property="og:image" content="assets/img/icono-synapta.png">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Iconos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M3 8h18"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+    <symbol id="i-sim" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/><path d="m9.5 9.5 2 2 3.5-3.5"/></symbol>
+    <symbol id="i-tune" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/><path d="M8.5 14a4 4 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11.5a7 7 0 0 0-14 0C5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7h.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.1 3.1Z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2Z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-fork" viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M17 21V3c-2 1.5-3 4-3 7v3h3"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15M5 19l7-7"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13a6 6 0 0 1-7.6 1.7l-7 7a2.1 2.1 0 0 1-3-3l7-7A6 6 0 0 1 12 4l1.7 1.3a4 4 0 0 0 1 1Z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M7 7h4v4c0 3-1.5 5-4 6M15 7h4v4c0 3-1.5 5-4 6"/></symbol>
+  </defs>
+</svg>
+
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<!-- ===================== CABECERA ===================== -->
+<header class="site-header" id="top">
+  <div class="wrap nav-row">
+    <a class="brand" href="#inicio" aria-label="Synapta, inicio" data-en-label="Synapta, home">
+      <img src="assets/img/logo-synapta.png" alt="Synapta" width="346" height="88">
+    </a>
+    <nav class="menu" id="menuNav" aria-label="Principal" data-en-label="Main">
+      <a href="#servicios" data-en="Services">Servicios</a>
+      <a href="#como-funciona" data-en="How it works">Cómo funciona</a>
+      <a href="#demos" data-en="Demos">Demos</a>
+      <a href="#nosotros" data-en="About us">Sobre nosotros</a>
+      <a href="#faq" data-en="FAQ">Preguntas</a>
+      <a href="#contacto" data-en="Contact">Contacto</a>
+      <button class="btn btn-green menu-cta" type="button" data-quote data-en="Get a price">Consultar precio</button>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang-switch" role="group" aria-label="Idioma" data-en-label="Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="btn btn-green nav-cta" type="button" data-quote data-en="Get a price">Consultar precio</button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menuNav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== PORTADA ===================== -->
+<section class="hero" id="inicio">
+  <canvas class="synapse" id="synapse" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill reveal"><span class="dot-live"></span><span data-en="Websites and AI agents for businesses that work by appointment">Webs y agentes de IA para negocios con cita o reserva</span></p>
+      <h1 class="reveal" data-en="Your business answering<br><span class='g'>and booking 24/7</span>">Tu negocio atendiendo<br><span class="g">y dando citas 24/7</span></h1>
+      <p class="lead reveal" data-en="We build your website and an AI assistant that answers your customers on the web, on WhatsApp and on the phone, finds a real free slot and books it. Everything lands in one panel, so you can focus on your work.">Creamos tu web y un asistente con inteligencia artificial que atiende a tus clientes en la web, por WhatsApp y por teléfono, busca un hueco libre real y da la cita. Todo llega a un único panel, para que tú te dediques a lo tuyo.</p>
+      <div class="hero-ctas reveal">
+        <button class="btn btn-green btn-lg" type="button" data-quote><span data-en="Get a price">Consultar precio</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <a class="btn btn-ghost btn-lg" href="#demos"><svg class="ic"><use href="#i-play"/></svg><span data-en="See the demos">Ver las demos</span></a>
+      </div>
+      <ul class="hero-points reveal">
+        <li><svg class="ic"><use href="#i-check"/></svg><span data-en="No need to change your number">Sin cambiar de número</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span data-en="Spanish and English">En español e inglés</span></li>
+        <li><svg class="ic"><use href="#i-check"/></svg><span data-en="Tailored to your business">Hecho a tu medida</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-visual reveal" aria-label="Ejemplo de conversación con el asistente" data-en-label="Example conversation with the assistant">
+      <div class="sector-chips" role="tablist" aria-label="Elige un sector" data-en-label="Choose a sector">
+        <button type="button" role="tab" data-sector="restaurante" aria-selected="true"><svg class="ic"><use href="#i-fork"/></svg><span data-en="Restaurant">Restaurante</span></button>
+        <button type="button" role="tab" data-sector="peluqueria" aria-selected="false"><svg class="ic"><use href="#i-scissors"/></svg><span data-en="Hair salon">Peluquería</span></button>
+        <button type="button" role="tab" data-sector="clinica" aria-selected="false"><svg class="ic"><use href="#i-leaf"/></svg><span data-en="Beauty clinic">Clínica</span></button>
+        <button type="button" role="tab" data-sector="taller" aria-selected="false"><svg class="ic"><use href="#i-wrench"/></svg><span data-en="Garage">Taller</span></button>
+      </div>
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-top">
+          <span class="avatar" id="chatAvatar">S</span>
+          <div><strong id="chatName">Sal y Brasa</strong><small><span class="online"></span><span data-en="AI assistant · online">Asistente IA · en línea</span></small></div>
+          <span class="channel" id="chatChannel">WhatsApp</span>
+        </div>
+        <div class="chat" id="chat" aria-live="polite"></div>
+        <div class="phone-input"><span data-en="Write a message…">Escribe un mensaje…</span><svg class="ic"><use href="#i-arrow"/></svg></div>
+      </div>
+      <div class="float-card notif" id="notif" aria-live="polite">
+        <span class="notif-ic"><svg class="ic"><use href="#i-bell"/></svg></span>
+        <div><small id="notifTitle">Nueva reserva · Panel</small><strong id="notifBody">Sáb 21:00 · 4 personas</strong><em id="notifNote">Terraza · 1 celíaco</em></div>
+      </div>
+      <div class="float-badge b1"><svg class="ic"><use href="#i-clock"/></svg><span id="chatTime">23:47</span></div>
+      <div class="float-badge b2"><svg class="ic"><use href="#i-globe"/></svg>ES · EN</div>
+      <p class="sample-note" data-en="Example conversation with one of our demos">Conversación de ejemplo con una de nuestras demos</p>
+    </div>
+  </div>
+
+  <div class="marquee" aria-label="Sectores" data-en-label="Sectors">
+    <div class="marquee-track" id="marquee"></div>
+  </div>
+</section>
+
+<!-- ===================== PROBLEMA / COMPARATIVA ===================== -->
+<section class="band light" id="problema">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="The problem">El problema</p>
+      <h2 data-en="Who answers the phone when you're with a customer?">¿Quién coge el teléfono cuando estás con un cliente?</h2>
+      <p data-en="Every unanswered call or message is a customer who books somewhere else. Switch between the two days and see the difference.">Cada llamada o mensaje sin responder es un cliente que reserva en otro sitio. Cambia entre los dos días y mira la diferencia.</p>
+    </div>
+
+    <div class="compare reveal">
+      <div class="toggle" role="tablist" aria-label="Comparativa" data-en-label="Comparison">
+        <button type="button" role="tab" data-mode="sin" aria-selected="true" data-en="A Tuesday without Synapta">Un martes sin Synapta</button>
+        <button type="button" role="tab" data-mode="con" aria-selected="false" data-en="A Tuesday with Synapta">Un martes con Synapta</button>
+        <span class="toggle-thumb" aria-hidden="true"></span>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICIOS ===================== -->
+<section class="band dark" id="servicios">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="Services">Servicios</p>
+      <h2 data-en="Everything your business needs to <span class='g'>never miss a booking</span>">Todo lo que tu negocio necesita para <span class="g">no perder ni una cita</span></h2>
+      <p data-en="Pick one piece or the whole set. We adapt it to your services, hours and way of working.">Elige una pieza o el conjunto completo. Lo adaptamos a tus servicios, horarios y forma de trabajar.</p>
+    </div>
+
+    <div class="services">
+      <!-- Web -->
+      <article class="service reveal" data-service="web">
+        <div class="service-ic"><svg class="ic"><use href="#i-web"/></svg></div>
+        <p class="service-tag" data-en="Your shop window on Google">Tu escaparate en Google</p>
+        <h3 data-en="Professional website">Web profesional</h3>
+        <p data-en="A fast, modern website designed for your business, ready for mobiles and for your customers to find you and book.">Una web rápida y moderna diseñada para tu negocio, pensada para el móvil y para que tus clientes te encuentren y reserven.</p>
+        <ul class="ticks">
+          <li data-en="Menu or services with prices and photos">Carta o servicios con precios y fotos</li>
+          <li data-en="Hours, location, how to get there and contact">Horario, ubicación, cómo llegar y contacto</li>
+          <li data-en="Booking button with real free slots">Botón de cita o reserva con huecos reales</li>
+          <li data-en="In Spanish and English">En español e inglés</li>
+          <li data-en="Ready to show up on Google">Preparada para salir en Google</li>
+        </ul>
+        <button class="btn btn-green" type="button" data-quote="web"><span data-en="Get a price">Consultar precio</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <!-- Agente -->
+      <article class="service featured reveal" data-service="agente">
+        <span class="ribbon" data-en="Most requested">El más pedido</span>
+        <div class="service-ic"><svg class="ic"><use href="#i-chat"/></svg></div>
+        <p class="service-tag" data-en="Chat · WhatsApp · Phone">Chat · WhatsApp · Teléfono</p>
+        <h3 data-en="AI booking agent 24/7">Agente de citas con IA 24/7</h3>
+        <p data-en="An assistant that understands your customers in their own words and handles bookings at any time, even while you're working or closed.">Un asistente que entiende a tus clientes con sus propias palabras y gestiona las citas a cualquier hora, también cuando estás trabajando o has cerrado.</p>
+        <div class="channels">
+          <span><svg class="ic"><use href="#i-web"/></svg><span data-en="Web chat">Chat web</span></span>
+          <span><svg class="ic"><use href="#i-wa"/></svg>WhatsApp</span>
+          <span><svg class="ic"><use href="#i-phone"/></svg><span data-en="Phone">Teléfono</span></span>
+        </div>
+        <ul class="ticks">
+          <li data-en="Books, changes and cancels appointments">Da, cambia y cancela citas</li>
+          <li data-en="Checks real availability before confirming">Comprueba la disponibilidad real antes de confirmar</li>
+          <li data-en="Answers common questions about your business">Responde las dudas frecuentes de tu negocio</li>
+          <li data-en="Notes allergies, preferences or symptoms">Apunta alergias, preferencias o síntomas</li>
+          <li data-en="Keeps your current phone number">Sin cambiar de número</li>
+        </ul>
+        <button class="btn btn-green" type="button" data-quote="agente"><span data-en="Get a price">Consultar precio</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <!-- Panel -->
+      <article class="service reveal" data-service="panel">
+        <div class="service-ic"><svg class="ic"><use href="#i-panel"/></svg></div>
+        <p class="service-tag" data-en="Your business at a glance">Tu negocio de un vistazo</p>
+        <h3 data-en="Management panel">Panel de gestión</h3>
+        <p data-en="Every booking, from every channel, in one place. Clear, live and easy to use from your phone or computer.">Todas las citas, de todos los canales, en un solo lugar. Claro, en directo y fácil de usar desde el móvil o el ordenador.</p>
+        <ul class="ticks">
+          <li data-en="Today's schedule for each professional">Agenda del día por profesional</li>
+          <li data-en="Live alert for every new booking">Aviso en directo de cada cita nueva</li>
+          <li data-en="Edit, move or add bookings by hand">Edita, mueve o añade citas a mano</li>
+          <li data-en="Team, specialities and days off">Equipo, especialidades y días libres</li>
+          <li data-en="Reminders for your customers">Recordatorios para tus clientes</li>
+        </ul>
+        <button class="btn btn-green" type="button" data-quote="panel"><span data-en="Get a price">Consultar precio</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </article>
+    </div>
+
+    <!-- Pack -->
+    <div class="pack reveal">
+      <div class="pack-copy">
+        <p class="kicker" data-en="Synapta pack">Pack Synapta</p>
+        <h3 data-en="Website + AI agent + panel, all connected">Web + agente de IA + panel, todo conectado</h3>
+        <p data-en="Your customers book from wherever they want and you see it all in one place. One single team takes care of everything.">Tus clientes reservan desde donde quieran y tú lo ves todo en un mismo sitio. Un único equipo se encarga de todo.</p>
+      </div>
+      <div class="pack-flow" aria-hidden="true">
+        <span class="node"><svg class="ic"><use href="#i-web"/></svg></span><i></i>
+        <span class="node"><svg class="ic"><use href="#i-chat"/></svg></span><i></i>
+        <span class="node"><svg class="ic"><use href="#i-phone"/></svg></span><i></i>
+        <span class="node big"><svg class="ic"><use href="#i-panel"/></svg></span>
+      </div>
+      <button class="btn btn-dark btn-lg" type="button" data-quote="pack"><span data-en="Get a price for the pack">Consultar precio del pack</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CÓMO FUNCIONA ===================== -->
+<section class="band light" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="How it works">Cómo funciona</p>
+      <h2 data-en="Up and running without headaches">En marcha sin quebraderos de cabeza</h2>
+      <p data-en="You don't need to know anything about technology. We take care of it and show you how to use it.">No necesitas saber nada de tecnología. Nosotros nos encargamos y te enseñamos a usarlo.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="num">1</span><h3 data-en="Tell us about your business">Nos cuentas tu negocio</h3><p data-en="A 15-minute call. We show you the demo for your sector, with no commitment.">Una llamada de 15 minutos. Te enseñamos la demo de tu sector, sin compromiso.</p></li>
+      <li class="step reveal"><span class="num">2</span><h3 data-en="We tailor it">Lo adaptamos a ti</h3><p data-en="Your services, prices, hours, team and the way you like to treat your customers.">Tus servicios, precios, horarios, equipo y la forma en que te gusta tratar a tus clientes.</p></li>
+      <li class="step reveal"><span class="num">3</span><h3 data-en="We launch it">Lo ponemos en marcha</h3><p data-en="On your website, your WhatsApp and your phone, keeping the same number.">En tu web, tu WhatsApp y tu teléfono, sin cambiar de número.</p></li>
+      <li class="step reveal"><span class="num">4</span><h3 data-en="You focus on your work">Tú, a lo tuyo</h3><p data-en="Bookings arrive in your panel. And we stay by your side for any adjustment.">Las citas llegan a tu panel. Y seguimos a tu lado para cualquier ajuste.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== DEMOS ===================== -->
+<section class="band dark" id="demos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="Real demos">Demos reales</p>
+      <h2 data-en="See it working in <span class='g'>a business like yours</span>">Míralo funcionar en <span class="g">un negocio como el tuyo</span></h2>
+      <p data-en="We have a working demo for each sector: website, assistant and panel.">Tenemos una demo funcionando para cada sector: web, asistente y panel.</p>
+    </div>
+    <div class="demo-tabs reveal" role="tablist" aria-label="Sectores" data-en-label="Sectors" id="demoTabs"></div>
+    <div class="demo reveal" id="demo"></div>
+    <p class="sample-note center" data-en="Demos built with sample businesses. Each assistant is adapted to the real business.">Demos hechas con negocios de ejemplo. Cada asistente se adapta al negocio real.</p>
+  </div>
+</section>
+
+<!-- ===================== VENTAJAS ===================== -->
+<section class="band deep" id="ventajas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker" data-en="Why Synapta">Por qué Synapta</p>
+      <h2 data-en="Less phone, <span class='g'>more customers</span>">Menos teléfono, <span class="g">más clientes</span></h2>
+    </div>
+    <div class="perks">
+      <div class="perk reveal"><svg class="ic"><use href="#i-clock"/></svg><h3 data-en="Open 24/7">Abierto 24/7</h3><p data-en="Your business answers at night, on Sundays and on holidays.">Tu negocio responde de noche, en domingo y en festivo.</p></div>
+      <div class="perk reveal"><svg class="ic"><use href="#i-sim"/></svg><h3 data-en="Same number">Mismo número</h3><p data-en="Your customers keep calling and writing where they always have.">Tus clientes siguen llamando y escribiendo donde siempre.</p></div>
+      <div class="perk reveal"><svg class="ic"><use href="#i-globe"/></svg><h3 data-en="Spanish and English">Español e inglés</h3><p data-en="Ideal for tourists and international customers.">Ideal para turistas y clientes internacionales.</p></div>
+      <div class="perk reveal"><svg class="ic"><use href="#i-tune"/></svg><h3 data-en="Made to measure">A tu medida</h3><p data-en="Your services, your rules and your tone. Not a generic template.">Tus servicios, tus reglas y tu tono. No una plantilla genérica.</p></div>
+      <div class="perk reveal"><svg class="ic"><use href="#i-panel"/></svg><h3 data-en="All in one place">Todo en un sitio</h3><p data-en="Web, WhatsApp and phone feed the same schedule.">Web, WhatsApp y teléfono llenan la misma agenda.</p></div>
+      <div class="perk reveal"><svg class="ic"><use href="#i-hand"/></svg><h3 data-en="Close at hand">Trato cercano</h3><p data-en="You talk to the people who build it, not to a call centre.">Hablas con quien lo hace, no con una centralita.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SOBRE NOSOTROS (pendiente de texto) ===================== -->
+<section class="band light" id="nosotros">
+  <div class="wrap about">
+    <div class="about-media reveal">
+      <div class="about-photo pendiente">
+        <img src="assets/img/marca-s.png" alt="" class="about-mark">
+        <span data-en="Team photo">Foto del equipo</span>
+      </div>
+      <div class="about-stamp"><img src="assets/img/logo-synapta.png" alt="Synapta"><span>Sevilla</span></div>
+    </div>
+    <div class="about-copy reveal">
+      <p class="kicker" data-en="About us">Sobre nosotros</p>
+      <h2 class="pendiente-t" data-en="Your headline about who we are">Vuestro titular sobre quiénes somos</h2>
+      <div class="ph-lines pendiente" aria-label="Texto pendiente" data-en-label="Text pending">
+        <span class="ph-label" data-en="Text pending · who we are and what we do">Texto pendiente · quiénes somos y a qué nos dedicamos</span>
+        <i></i><i></i><i></i><i class="short"></i>
+      </div>
+      <div class="founders">
+        <div class="founder pendiente"><span class="f-photo"><svg class="ic"><use href="#i-user"/></svg></span><div><strong data-en="Name">Nombre</strong><small data-en="Role">Cargo</small></div></div>
+        <div class="founder pendiente"><span class="f-photo"><svg class="ic"><use href="#i-user"/></svg></span><div><strong data-en="Name">Nombre</strong><small data-en="Role">Cargo</small></div></div>
+      </div>
+      <div class="values">
+        <div class="value pendiente"><span class="num">1</span><span data-en="Value">Valor</span></div>
+        <div class="value pendiente"><span class="num">2</span><span data-en="Value">Valor</span></div>
+        <div class="value pendiente"><span class="num">3</span><span data-en="Value">Valor</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="band dark" id="faq">
+  <div class="wrap faq-grid">
+    <div class="sec-head left reveal">
+      <p class="kicker" data-en="FAQ">Preguntas frecuentes</p>
+      <h2 data-en="Everything you're wondering">Todo lo que te estás preguntando</h2>
+      <p data-en="Anything else? Write to us and we'll answer you personally.">¿Algo más? Escríbenos y te respondemos personalmente.</p>
+      <button class="btn btn-ghost" type="button" data-quote><span data-en="Ask us">Pregúntanos</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+    </div>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ===================== CTA + CONTACTO ===================== -->
+<section class="cta-band" id="contacto">
+  <div class="wrap cta-grid">
+    <div class="cta-copy reveal">
+      <h2 data-en="Shall we talk about your business?">¿Hablamos de tu negocio?</h2>
+      <p data-en="Tell us what you need and we'll send you a no-commitment proposal with the price.">Cuéntanos qué necesitas y te enviamos una propuesta con precio, sin compromiso.</p>
+      <button class="btn btn-dark btn-lg" type="button" data-quote><span data-en="Get a price">Consultar precio</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+    </div>
+    <div class="contact-card reveal">
+      <a class="c-row" id="cPhone1" href="tel:+34611463341"><svg class="ic"><use href="#i-phone"/></svg><span><small data-en="Call us">Llámanos</small><strong>611 463 341</strong></span></a>
+      <a class="c-row" id="cPhone2" href="tel:+34637621303"><svg class="ic"><use href="#i-phone"/></svg><span><small data-en="Or on">O al</small><strong>637 621 303</strong></span></a>
+      <a class="c-row" id="cWa" href="https://wa.me/34611463341" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><span><small>WhatsApp</small><strong data-en="Write to us">Escríbenos</strong></span></a>
+      <a class="c-row" id="cMail" href="mailto:synapta.agencia@gmail.com"><svg class="ic"><use href="#i-mail"/></svg><span><small>Email</small><strong>synapta.agencia@gmail.com</strong></span></a>
+      <div class="c-row static"><svg class="ic"><use href="#i-pin"/></svg><span><small data-en="Where">Dónde</small><strong>Sevilla</strong></span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== PIE ===================== -->
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <img src="assets/img/logo-synapta.png" alt="Synapta" class="foot-logo" width="346" height="88">
+      <p data-en="Websites and AI agents for businesses that work by appointment.">Webs y agentes de IA para negocios con cita o reserva.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/synapta.agencia/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="#i-insta"/></svg></a>
+        <a href="https://www.linkedin.com/company/synapta-agencia/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic"><use href="#i-in"/></svg></a>
+        <a href="https://wa.me/34611463341" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+    <nav aria-label="Pie" data-en-label="Footer">
+      <strong data-en="Services">Servicios</strong>
+      <a href="#servicios" data-en="Professional website">Web profesional</a>
+      <a href="#servicios" data-en="AI booking agent">Agente de citas con IA</a>
+      <a href="#servicios" data-en="Management panel">Panel de gestión</a>
+    </nav>
+    <nav aria-label="Empresa" data-en-label="Company">
+      <strong data-en="Company">Synapta</strong>
+      <a href="#nosotros" data-en="About us">Sobre nosotros</a>
+      <a href="#demos" data-en="Demos">Demos</a>
+      <a href="#faq" data-en="FAQ">Preguntas frecuentes</a>
+      <a href="privacidad.html" data-en="Privacy policy">Política de privacidad</a>
+    </nav>
+    <div>
+      <strong data-en="Contact">Contacto</strong>
+      <p>611 463 341 · 637 621 303<br>synapta.agencia@gmail.com<br>Sevilla</p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© <span class="js-year">2026</span> Synapta</span>
+    <a href="#top" class="to-top" data-en="Back to top ↑">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/34611463341" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-en-label="Write to us on WhatsApp"><svg class="ic"><use href="#i-wa"/></svg></a>
+
+<!-- ===================== FORMULARIO: CONSULTAR PRECIO ===================== -->
+<div class="modal" id="quote" role="dialog" aria-modal="true" aria-labelledby="quoteTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box">
+    <button class="modal-x" type="button" data-close aria-label="Cerrar" data-en-label="Close"><svg class="ic"><use href="#i-x"/></svg></button>
+    <div class="q-head">
+      <img src="assets/img/logo-synapta.png" alt="Synapta" class="q-logo">
+      <h2 id="quoteTitle" data-en="Get a price">Consultar precio</h2>
+      <p data-en="Three quick steps. We'll get back to you with a tailored proposal.">Tres pasos rápidos. Te respondemos con una propuesta a tu medida.</p>
+      <div class="q-steps" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+    </div>
+
+    <form id="quoteForm" novalidate>
+      <!-- Paso 1 -->
+      <fieldset class="q-step" data-step="1">
+        <legend data-en="What are you interested in?">¿Qué te interesa?</legend>
+        <p class="q-hint" data-en="You can choose more than one.">Puedes elegir más de uno.</p>
+        <div class="choice-grid" id="svcChoices">
+          <label class="choice"><input type="checkbox" name="servicios" id="svc-web" value="Web profesional"><span><svg class="ic"><use href="#i-web"/></svg><b data-en="Professional website">Web profesional</b></span></label>
+          <label class="choice"><input type="checkbox" name="servicios" id="svc-agente" value="Agente de IA (chat y WhatsApp)"><span><svg class="ic"><use href="#i-chat"/></svg><b data-en="AI agent (chat and WhatsApp)">Agente de IA (chat y WhatsApp)</b></span></label>
+          <label class="choice"><input type="checkbox" name="servicios" id="svc-voz" value="Agente de voz (teléfono)"><span><svg class="ic"><use href="#i-phone"/></svg><b data-en="Voice agent (phone)">Agente de voz (teléfono)</b></span></label>
+          <label class="choice"><input type="checkbox" name="servicios" id="svc-panel" value="Panel de gestión"><span><svg class="ic"><use href="#i-panel"/></svg><b data-en="Management panel">Panel de gestión</b></span></label>
+          <label class="choice wide"><input type="checkbox" name="servicios" id="svc-pack" value="Pack completo"><span><svg class="ic"><use href="#i-spark"/></svg><b data-en="Full pack (website + agent + panel)">Pack completo (web + agente + panel)</b></span></label>
+          <label class="choice wide"><input type="checkbox" name="servicios" id="svc-nose" value="No lo sé, que me aconsejen"><span><svg class="ic"><use href="#i-hand"/></svg><b data-en="Not sure, advise me">No lo sé, aconsejadme</b></span></label>
+        </div>
+        <label class="field">
+          <span data-en="Your sector">Sector de tu negocio</span>
+          <select id="q-sector" name="sector">
+            <option value="" data-en="Choose…">Elige…</option>
+            <option value="Restaurante o bar" data-en="Restaurant or bar">Restaurante o bar</option>
+            <option value="Peluquería o barbería" data-en="Hair salon or barber">Peluquería o barbería</option>
+            <option value="Centro de estética o clínica" data-en="Beauty centre or clinic">Centro de estética o clínica</option>
+            <option value="Taller" data-en="Garage">Taller</option>
+            <option value="Fisioterapia o salud" data-en="Physiotherapy or health">Fisioterapia o salud</option>
+            <option value="Otro" data-en="Other">Otro</option>
+          </select>
+        </label>
+        <p class="q-error" id="err1" role="alert"></p>
+      </fieldset>
+
+      <!-- Paso 2 -->
+      <fieldset class="q-step" data-step="2" hidden>
+        <legend data-en="About your business">Sobre tu negocio</legend>
+        <label class="field">
+          <span data-en="Business name *">Nombre del negocio *</span>
+          <input id="q-negocio" name="negocio" type="text" autocomplete="organization" required>
+        </label>
+        <label class="field">
+          <span data-en="City">Ciudad</span>
+          <input id="q-ciudad" name="ciudad" type="text" autocomplete="address-level2" placeholder="Sevilla" data-en-ph="Seville">
+        </label>
+        <div class="field">
+          <span data-en="Do you have a website?">¿Tienes web?</span>
+          <div class="seg" role="radiogroup">
+            <label><input type="radio" name="tieneWeb" id="q-web-si" value="Sí"><span data-en="Yes">Sí</span></label>
+            <label><input type="radio" name="tieneWeb" id="q-web-mejorar" value="Sí, pero hay que mejorarla"><span data-en="Yes, needs work">Sí, pero mejorable</span></label>
+            <label><input type="radio" name="tieneWeb" id="q-web-no" value="No"><span>No</span></label>
+          </div>
+        </div>
+        <label class="field">
+          <span data-en="Website or Instagram (optional)">Web o Instagram (opcional)</span>
+          <input id="q-enlace" name="enlace" type="text" placeholder="@tunegocio" data-en-ph="@yourbusiness">
+        </label>
+        <div class="field">
+          <span data-en="How do customers book today?">¿Cómo te piden cita ahora?</span>
+          <div class="seg wrap-seg">
+            <label><input type="checkbox" name="canalActual" id="q-c-tel" value="Teléfono"><span data-en="Phone">Teléfono</span></label>
+            <label><input type="checkbox" name="canalActual" id="q-c-wa" value="WhatsApp"><span>WhatsApp</span></label>
+            <label><input type="checkbox" name="canalActual" id="q-c-ig" value="Instagram"><span>Instagram</span></label>
+            <label><input type="checkbox" name="canalActual" id="q-c-app" value="App de citas"><span data-en="Booking app">App de citas</span></label>
+            <label><input type="checkbox" name="canalActual" id="q-c-no" value="No trabajo con cita"><span data-en="No appointments">Sin cita</span></label>
+          </div>
+        </div>
+        <p class="q-error" id="err2" role="alert"></p>
+      </fieldset>
+
+      <!-- Paso 3 -->
+      <fieldset class="q-step" data-step="3" hidden>
+        <legend data-en="How can we reach you?">¿Cómo te contactamos?</legend>
+        <div class="two">
+          <label class="field">
+            <span data-en="Your name *">Tu nombre *</span>
+            <input id="q-nombre" name="nombre" type="text" autocomplete="name" required>
+          </label>
+          <label class="field">
+            <span data-en="Phone *">Teléfono *</span>
+            <input id="q-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" required>
+          </label>
+        </div>
+        <label class="field">
+          <span>Email</span>
+          <input id="q-email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" data-en-ph="you@email.com">
+        </label>
+        <div class="field">
+          <span data-en="We'd rather contact you by">Prefiero que me contactéis por</span>
+          <div class="seg">
+            <label><input type="radio" name="preferencia" id="q-p-wa" value="WhatsApp" checked><span>WhatsApp</span></label>
+            <label><input type="radio" name="preferencia" id="q-p-tel" value="Llamada"><span data-en="Call">Llamada</span></label>
+            <label><input type="radio" name="preferencia" id="q-p-mail" value="Email"><span>Email</span></label>
+          </div>
+        </div>
+        <div class="field">
+          <span data-en="Best time">Mejor horario</span>
+          <div class="seg">
+            <label><input type="radio" name="horario" id="q-h-m" value="Mañana"><span data-en="Morning">Mañana</span></label>
+            <label><input type="radio" name="horario" id="q-h-t" value="Tarde"><span data-en="Afternoon">Tarde</span></label>
+            <label><input type="radio" name="horario" id="q-h-x" value="Cualquiera" checked><span data-en="Any">Cualquiera</span></label>
+          </div>
+        </div>
+        <label class="field">
+          <span data-en="Anything else you want to tell us?">¿Algo más que quieras contarnos?</span>
+          <textarea id="q-mensaje" name="mensaje" rows="3" placeholder="Ej.: tenemos 3 peluqueras y abrimos los sábados" data-en-ph="E.g. we have 3 stylists and open on Saturdays"></textarea>
+        </label>
+        <label class="hp" aria-hidden="true">Web <input id="q-hp" name="web_hp" type="text" tabindex="-1" autocomplete="off"></label>
+        <label class="consent">
+          <input id="q-privacidad" name="privacidad" type="checkbox" required>
+          <span data-en="I accept the <a href='privacidad.html' target='_blank'>privacy policy</a> and that Synapta contacts me about this request. *">Acepto la <a href="privacidad.html" target="_blank">política de privacidad</a> y que Synapta me contacte por esta consulta. *</span>
+        </label>
+        <p class="q-error" id="err3" role="alert"></p>
+      </fieldset>
+
+      <div class="q-nav">
+        <button class="btn btn-text" type="button" id="qBack" hidden><svg class="ic"><use href="#i-back"/></svg><span data-en="Back">Atrás</span></button>
+        <button class="btn btn-green" type="button" id="qNext"><span data-en="Continue">Continuar</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+        <button class="btn btn-green" type="submit" id="qSend" hidden><span data-en="Send request">Enviar consulta</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+      </div>
+    </form>
+
+    <div class="q-done" id="qDone" hidden>
+      <div class="done-ic"><svg class="ic"><use href="#i-check"/></svg></div>
+      <h2 id="doneTitle" data-en="Request sent!">¡Consulta enviada!</h2>
+      <p id="doneText" data-en="Thanks. We've received your request and we'll contact you very soon with a proposal for your business.">Gracias. Hemos recibido tu consulta y te contactaremos muy pronto con una propuesta para tu negocio.</p>
+      <p class="demo-note" id="demoNote" hidden data-en="Demo mode: this request was not sent anywhere. Connect the form in js/config.js.">Modo demostración: esta consulta no se ha enviado a ningún sitio. Conecta el formulario en js/config.js.</p>
+      <div class="done-ctas">
+        <a class="btn btn-ghost-dark" href="https://wa.me/34611463341" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><span data-en="Can't wait? WhatsApp us">¿Con prisa? Escríbenos por WhatsApp</span></a>
+        <button class="btn btn-green" type="button" data-close><span data-en="Back to the website">Volver a la web</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
