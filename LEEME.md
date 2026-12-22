@@ -18,13 +18,12 @@ y abre http://localhost:5190
 | Colores y estilos | `css/styles.css` (variables al principio; colores de marca de `Redes/marca/marca.md`) |
 | Política de privacidad (completar titular, NIF y dirección) | `privacidad.html` (lo resaltado en verde) |
 
-## Sección «Sobre nosotros» (pendiente)
-Está diseñada pero vacía, con los huecos marcados con borde discontinuo (clase `pendiente`) en `index.html`, sección `id="nosotros"`:
-- **Foto del equipo**: sustituye el bloque `.about-photo` por `<img src="assets/img/equipo.jpg" alt="…">`.
-- **Titular** (`h2.pendiente-t`) y **texto** (`.ph-lines`): cambia el bloque por uno o dos `<p>`.
-- **Fundadores** (`.founder`): nombre, cargo y foto.
-- **Valores** (`.value`): tres palabras o frases cortas.
-Al rellenar cada hueco, quita la clase `pendiente` (y `pendiente-t` del titular) y añade su `data-en` con la traducción.
+## Sección «Sobre nosotros»
+En `index.html`, sección `id="nosotros"`. Fotos de los socios en `assets/img/rafael.jpg` y `assets/img/juanjo.jpg` (sacadas de LinkedIn).
+- **Foto del equipo** (pendiente): de momento se muestra el logo. Cuando la tengáis, sustituid el bloque `.about-photo` por `<img src="assets/img/equipo.jpg" alt="…">`.
+- **Socios** (`.founder`): nombre, cargo, una línea de trayectoria y enlace a LinkedIn.
+- **Valores** (`.value`): tres frases cortas.
+Cada texto lleva su traducción en el atributo `data-en`.
 
 ## Formulario «Consultar precio»
 Cada botón «Consultar precio» abre el formulario en 3 pasos (qué le interesa → su negocio → contacto) y marca ya el servicio de la tarjeta desde la que se pulsó. Valida los campos, tiene un campo oculto antispam y casilla de privacidad. Envía a `formEndpoint`. Si no hay destino configurado, funciona en modo demostración.
