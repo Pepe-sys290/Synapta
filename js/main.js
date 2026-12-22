@@ -126,7 +126,7 @@
   ];
   function renderMarquee() {
     var one = SECTORS.map(function (s) { return "<span>" + esc(L(s)) + "</span>"; }).join("");
-    $("#marquee").innerHTML = one + one;
+    $("#marquee").innerHTML = one;
   }
   renderers.push(renderMarquee);
 
